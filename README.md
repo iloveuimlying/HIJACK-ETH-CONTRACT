@@ -105,6 +105,3 @@ The main.py script builds, signs, and sends a transaction to the contract's with
 
 Transaction Decoding*
 The decoder.py script parses the transaction receipt and logs, providing detailed information about the transaction, such as gas used, block number, and emitted events.
-
-
-https://notrack.ai/
