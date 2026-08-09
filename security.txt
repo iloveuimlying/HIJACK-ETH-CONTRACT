@@ -1,0 +1,9 @@
+Never Hardcode Private Keys: Use the .env file and load variables with python-dotenv.
+
+Test on Testnet: Always test your scripts on a testnet (e.g., Sepolia) before running on Mainnet.
+
+Use a Dedicated Wallet: Use a hardware wallet or a dedicated hot wallet for transactions to minimize exposure.
+
+Estimate Gas: Always estimate gas before sending a transaction to avoid underpayment or overpayment.
+
+Nonce Management: Ensure you are using the correct nonce for your wallet to avoid transaction reverts.

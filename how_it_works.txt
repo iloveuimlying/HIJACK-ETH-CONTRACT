@@ -1,0 +1,14 @@
+Vulnerability Check
+The check_vulnerability.py script attempts to estimate the gas for a withdraw() call from a random address. If the gas estimate succeeds, it indicates that the function is likely permissionless (i.e., any address can call it). If it reverts, the function may be protected by modifiers like onlyOwner.
+
+Owner Identification
+The get_owner.py script reads the owner variable from the contract's storage. This helps determine if the withdraw function is protected by an onlyOwner modifier.
+
+Balance Monitoring
+The monitor_balance.py script polls the contract's balance every 5 seconds and prints any changes. This is useful for catching liquidity inflows or outflows.
+
+Transaction Execution
+The main.py script builds, signs, and sends a transaction to the contract's withdraw() function. It includes error handling and waits for the transaction receipt to confirm success.
+
+Transaction Decoding
+The decoder.py script parses the transaction receipt and logs, providing detailed information about the transaction, such as gas used, block number, and emitted events.

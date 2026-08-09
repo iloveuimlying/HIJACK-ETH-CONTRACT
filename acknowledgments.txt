@@ -1,0 +1,4 @@
+Web3.py for the Python Ethereum library.
+Etherscan for block explorer services.
+Infura for RPC endpoints.
+OpenZeppelin for standard contract libraries.
